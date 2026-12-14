@@ -17,3 +17,9 @@ raw/ring-turn-alpha.mov
 coulee-reel-draft.mp4
 coulee-opening.mp4
 coulee-scroll-preview.mp4
+# the repository holds the website only; reels and their material stay local
+/coulee-reel*.mp4
+/REEL-PLAN.md
+/instagram-*.txt
+/tools/reel/
+/raw/reel/

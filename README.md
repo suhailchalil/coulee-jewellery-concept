@@ -1,8 +1,7 @@
 # Coulée: fine jewellery concept site
 
 A concept website for a fictional fine jewellery atelier, made by Tomato Studio
-as a portfolio piece and as the subject of a Buzz-style reel. Coulée is not a
-real shop; the footer says so.
+as a portfolio piece. Coulée is not a real shop; the footer says so.
 
 ## Run it
 
@@ -15,8 +14,7 @@ caching off, so video seeking and edits work while developing.
 
 ## What's on the page
 
-Built on what makes Buzz Interactive's viral site reels work: one object
-carries you into each next scene, big moving type, a drawn process, a 3D
+One object carries you into each next scene, big moving type, a drawn process, a 3D
 carousel, and one bold colour (molten gold) that fills the screen.
 
 1. **The pour** (black, pinned): "Coulée" in giant letters filled with moving
@@ -53,7 +51,6 @@ motion on, nothing is pinned and every scene shows its finished state.
 - `raw/clip-gold-pour.mp4`, `raw/clip-ring-turn.mp4`: the generated clips
   (Kling 3.0)
 - `raw/clip-ring-cutout.mp4`: the ring with its background removed, on black
-- `raw/ring-turn-alpha.mov`: ProRes 4444 with alpha, for editing the reel
 - `raw/stills/indian-style-unused/`: the first direction, not used
 - `tools/encode-clips.sh`: re-creates everything in `site/assets/` from `raw/`
 
