@@ -1,0 +1,19 @@
+# recordings, composed frames and browser profiles: the scripts rebuild them
+raw/frames/
+raw/reel/frames/
+raw/reel/out/
+raw/reel/scroll/
+raw/reel/chrome-profile*/
+*.log
+__pycache__/
+# review sheets and takes that are not used
+raw/reel/*-options.jpg
+raw/reel/room-3-shoulder.png
+raw/stills/*.jpg
+raw/stills/indian-style-unused/
+# large, rebuilt by tools/encode-clips.sh
+raw/ring-turn-alpha.mov
+# earlier drafts of the reel
+coulee-reel-draft.mp4
+coulee-opening.mp4
+coulee-scroll-preview.mp4

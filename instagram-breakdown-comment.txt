@@ -1,0 +1,15 @@
+Here's how we built Coulée 👇
+
+1. The name. "Coulée" fills the screen in moving gold. Scroll, and you fly through the "l" into the film of the pour.
+
+2. The handovers. Each part carries you into the next: a flood of gold, a ring you fly through, a lamp's light, the lid of a box.
+
+3. The ring. It turns one full circle as you scroll, built from 72 see-through frames, with fine lines pointing to the stone, the claws and the band.
+
+4. The making. Six line drawings draw themselves, from melting the gold at 1,064°C to the finished box.
+
+5. The pictures. The film, the ring and the photos were art-directed with AI, then checked one by one.
+
+6. The code. Plain HTML, CSS and JavaScript. No animation library, no template. It works on phones, and it switches to a calm still version if you turn motion off.
+
+Want this for your jewellery brand, shop or restaurant? Reply here and tell us about it ✨

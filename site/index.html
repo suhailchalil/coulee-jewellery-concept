@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coulée · Gold, poured by hand</title>
+  <meta name="description" content="Coulée makes fine jewellery from the first pour of gold to the final polish, in one small atelier. A concept website by Tomato Studio.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:title" content="Coulée · Gold, poured by hand">
+  <meta property="og:description" content="A concept website for a fine jewellery atelier, by Tomato Studio.">
+  <meta property="og:image" content="assets/pour-last.webp">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23D4A045' stroke-width='4'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body data-tone="night">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="bar">
+    <a class="mark" href="#top" aria-label="Coulée, back to the top">Coulée</a>
+    <nav aria-label="Main">
+      <a href="#solitaire">The Solitaire</a>
+      <a href="#atelier">Atelier</a>
+      <a href="#collection">Collection</a>
+      <a class="bar-book" href="#visit">Book a viewing</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- 1. The pour plays inside the name, the letters open, the gold floods the screen -->
+    <section class="pour scene" id="top" data-pin aria-labelledby="pour-title">
+      <div class="pin">
+        <video class="pour-film" src="assets/pour.mp4" poster="assets/pour-first.webp" muted playsinline preload="auto" aria-hidden="true"></video>
+        <div class="molten-bg" aria-hidden="true"></div>
+        <div class="letters" aria-hidden="true">
+          <span class="word">Cou<br class="phone-break"><span class="stem">l</span>ée</span>
+        </div>
+        <h1 id="pour-title" class="sr-only">Coulée, fine jewellery poured by hand</h1>
+        <p class="pour-line">Gold, poured by&nbsp;hand.</p>
+        <p class="pour-sub">Fine jewellery made from the first pour to the final polish, in one small atelier.</p>
+        <p class="hint" aria-hidden="true">Scroll</p>
+        <div class="glow" aria-hidden="true"></div>
+        <div class="flood" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- 2. 1,064°C, then the words slide past with the pieces floating over them -->
+    <section class="marquee scene" data-pin aria-labelledby="heat-title">
+      <div class="pin">
+        <div class="heat">
+          <h2 id="heat-title" class="heat-num">1,064°C</h2>
+          <p class="heat-note">The heat at which gold turns to liquid. Every piece we make starts here.</p>
+        </div>
+        <p class="row row-a" aria-hidden="true">Poured by hand</p>
+        <p class="row row-b" aria-hidden="true">Signed inside</p>
+        <div class="floaters" aria-hidden="true">
+          <img class="fl" style="--x:6%;--w:15vw;--s:1.15;--r:-6deg" src="assets/card-earrings.webp" alt="">
+          <img class="fl" style="--x:27%;--w:12vw;--s:0.8;--r:4deg" src="assets/card-necklace.webp" alt="">
+          <img class="fl" style="--x:47%;--w:16vw;--s:1.35;--r:-3deg" src="assets/card-signet.webp" alt="">
+          <img class="fl" style="--x:68%;--w:12vw;--s:0.95;--r:7deg" src="assets/card-hoops.webp" alt="">
+          <img class="fl" style="--x:83%;--w:14vw;--s:1.2;--r:-5deg" src="assets/card-bracelet.webp" alt="">
+        </div>
+        <div class="portal" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- 3. The Solitaire: one turn of the ring, lines point to its parts -->
+    <section class="ring scene" id="solitaire" data-pin aria-labelledby="ring-title">
+      <div class="pin">
+        <p class="ring-word" aria-hidden="true">Solitaire</p>
+        <h2 id="ring-title" class="ring-title">The Solitaire</h2>
+        <div class="ring-stage">
+          <canvas class="ring-canvas" width="800" height="800" role="img" aria-label="A yellow gold solitaire ring with a round diamond, turning slowly"></canvas>
+          <img class="ring-still" src="assets/ring/r10.webp" alt="" aria-hidden="true">
+          <span class="dot" style="--ax:.40;--ay:.17"></span>
+          <span class="dot" style="--ax:.59;--ay:.30"></span>
+          <span class="dot" style="--ax:.44;--ay:.87"></span>
+          <span class="dot" style="--ax:.56;--ay:.87"></span>
+        </div>
+        <svg class="ring-lines" aria-hidden="true"><path/><path/><path/><path/></svg>
+        <ul class="callouts">
+          <li class="co co-l" style="--cy:.17"><strong>The stone</strong>A round brilliant diamond, from half a carat to two.</li>
+          <li class="co co-r" style="--cy:.30"><strong>Four claws</strong>Each one bent over the stone by hand, under a loupe.</li>
+          <li class="co co-l" style="--cy:.80"><strong>The band</strong>It narrows as it rises, so the stone sits close to the finger.</li>
+          <li class="co co-r" style="--cy:.80"><strong>The gold</strong>18-karat yellow gold, cast from our own pour.</li>
+        </ul>
+        <div class="ring-end">
+          <p>Price on request, with the stone you choose.</p>
+          <a class="btn" href="#visit">Book a viewing</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. The atelier: the lamp's light fills the screen -->
+    <section class="atelier scene" id="atelier" data-pin aria-labelledby="atelier-title">
+      <div class="pin">
+        <img class="atelier-photo" src="assets/workshop.webp" alt="A jeweller's hands setting a diamond into a gold ring under a desk lamp" loading="lazy">
+        <div class="atelier-copy">
+          <h2 id="atelier-title">One lamp. One pair of hands.</h2>
+          <p>Every piece is made at the same bench, from the pour to the polish. Nothing is sent out.</p>
+        </div>
+        <div class="lamp" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- 5. The process draws itself as you scroll -->
+    <section class="process scene" data-pin aria-labelledby="process-title">
+      <div class="pin">
+        <h2 id="process-title" class="process-title">From the pour to the box, in&nbsp;one&nbsp;room.</h2>
+        <svg class="strip" viewBox="0 0 3000 640" role="img" aria-label="How a piece is made: melted, cast, shaped, set, polished and boxed">
+          <path class="bench" pathLength="1" d="M0 470 H3000"/>
+          <g class="st">
+            <path pathLength="1" d="M150 470 V320 Q150 290 180 290 H320 Q350 290 350 320 V470"/>
+            <path pathLength="1" d="M205 370 H295 Q300 370 300 375 V435 Q300 440 295 440 H205 Q200 440 200 435 V375 Q200 370 205 370 Z"/>
+            <path pathLength="1" d="M232 436 C222 422 232 408 238 400 C242 410 248 414 246 424 C244 432 238 436 232 436 Z M258 436 C250 424 258 414 262 406 C266 414 272 418 270 426 C268 433 263 436 258 436 Z"/>
+            <path pathLength="1" d="M205 290 L215 222 H285 L295 290"/>
+            <path class="molten" d="M214 222 a36 8 0 1 0 72 0 a36 8 0 1 0 -72 0 Z"/>
+            <path pathLength="1" d="M232 200 q8 -10 0 -20 q-8 -10 0 -20 M250 196 q8 -10 0 -20 q-8 -10 0 -20 M268 200 q8 -10 0 -20 q-8 -10 0 -20"/>
+            <text class="st-name" x="250" y="545">Melt</text>
+            <text class="st-line" x="250" y="585">Gold is melted in a crucible at 1,064°C.</text>
+          </g>
+          <g class="st">
+            <path pathLength="1" d="M688.9 196.9 L645.1 264.6 L683.4 296.7 L742.5 241.9 Z"/>
+            <path pathLength="1" d="M652 252 L560 206 M670 284 L566 238 M560 206 Q548 222 566 238"/>
+            <path class="molten" d="M742 244 C755 262 764 300 766 398 L774 398 C772 300 762 258 748 240 Z"/>
+            <path pathLength="1" d="M690 470 V402 H850 V470 M748 402 L740 386 H792 L784 402 M690 436 H850"/>
+            <path pathLength="1" d="M752 452 a18 10 0 1 0 36 0 a18 10 0 1 0 -36 0"/>
+            <text class="st-name" x="750" y="545">Cast</text>
+            <text class="st-line" x="750" y="585">Poured into a mould carved for the piece.</text>
+          </g>
+          <g class="st">
+            <path pathLength="1" d="M1110 356 L1380 338 V386 L1110 368 Q1100 362 1110 356 Z"/>
+            <path pathLength="1" d="M1380 470 V320 H1440 V470"/>
+            <path pathLength="1" d="M1228 362 a12 26 0 1 0 24 0 a12 26 0 1 0 -24 0"/>
+            <path pathLength="1" d="M1236 252 L1320 176 M1196 236 L1226 278 L1254 258 L1224 216 Z"/>
+            <path pathLength="1" d="M1262 296 l12 -14 M1280 306 l16 -8 M1250 290 l2 -18"/>
+            <text class="st-name" x="1250" y="545">Shape</text>
+            <text class="st-line" x="1250" y="585">Hammered round on a steel mandrel.</text>
+          </g>
+          <g class="st">
+            <path pathLength="1" d="M1722 470 L1732 422 H1768 L1778 470"/>
+            <path pathLength="1" d="M1704 376 a46 46 0 1 0 92 0 a46 46 0 1 0 -92 0 M1714 376 a36 36 0 1 0 72 0 a36 36 0 1 0 -72 0"/>
+            <path pathLength="1" d="M1738 332 L1726 292 M1762 332 L1774 292"/>
+            <path pathLength="1" d="M1734 272 H1766 L1780 288 L1750 318 L1720 288 Z M1720 288 H1780"/>
+            <path pathLength="1" d="M1788 282 L1884 188 M1796 292 L1894 202 M1884 188 L1894 202"/>
+            <path pathLength="1" d="M1616 230 a34 34 0 1 0 68 0 a34 34 0 1 0 -68 0 M1626 254 L1594 286"/>
+            <path pathLength="1" d="M1750 256 v-18 M1741 247 h18"/>
+            <text class="st-name" x="1750" y="545">Set</text>
+            <text class="st-line" x="1750" y="585">The stone goes in under a loupe, claw by claw.</text>
+          </g>
+          <g class="st">
+            <path pathLength="1" d="M2300 470 V400 Q2300 380 2320 380 H2400 Q2420 380 2420 400 V470"/>
+            <path pathLength="1" d="M2138 380 a62 62 0 1 0 124 0 a62 62 0 1 0 -124 0 M2156 380 a44 44 0 1 0 88 0 a44 44 0 1 0 -88 0 M2192 380 a8 8 0 1 0 16 0 a8 8 0 1 0 -16 0 M2208 380 H2300"/>
+            <path pathLength="1" d="M2124 324 a86 86 0 0 1 52 -36 M2278 440 a86 86 0 0 1 -52 36"/>
+            <path pathLength="1" d="M2136 444 a14 14 0 1 0 28 0 a14 14 0 1 0 -28 0"/>
+            <path pathLength="1" d="M2134 452 l-28 12 M2132 442 l-30 -2 M2138 460 l-18 18"/>
+            <text class="st-name" x="2250" y="545">Polish</text>
+            <text class="st-line" x="2250" y="585">Two days on the wheel, by hand.</text>
+          </g>
+          <g class="st">
+            <path pathLength="1" d="M2650 470 V400 H2850 V470"/>
+            <path pathLength="1" d="M2650 400 L2672 300 H2872 L2850 400"/>
+            <path pathLength="1" d="M2672 400 Q2750 366 2828 400 M2750 380 V400"/>
+            <path pathLength="1" d="M2730 372 a20 20 0 1 0 40 0 a20 20 0 1 0 -40 0"/>
+            <path pathLength="1" d="M2742 350 H2758 L2765 342 L2758 334 H2742 L2735 342 Z"/>
+            <path pathLength="1" d="M2750 318 v-22 M2716 326 l-14 -16 M2784 326 l14 -16"/>
+            <text class="st-name" x="2750" y="545">Box</text>
+            <text class="st-line" x="2750" y="585">Hallmarked, signed inside, and boxed.</text>
+          </g>
+          <g class="piece"><circle class="piece-drop" r="10" cy="458"/><circle class="piece-ring" r="11" cy="457"/></g>
+        </svg>
+        <div class="lid" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- 6. The collection turns in 3D -->
+    <section class="carousel scene" id="collection" data-pin aria-labelledby="collection-title">
+      <div class="pin">
+        <p class="car-word" aria-hidden="true">The collection</p>
+        <h2 id="collection-title" class="car-title">Choose your piece</h2>
+        <div class="car-view">
+          <div class="car-spin">
+            <figure class="card card-ring" data-name="The Solitaire" data-line="Round diamond, four claws, 18-karat gold."><img src="assets/ring/r10.webp" alt="The Solitaire ring"></figure>
+            <figure class="card" data-name="The Drop earrings" data-line="A slim bar of gold ending in one diamond."><img src="assets/card-earrings.webp" alt="Gold drop earrings with diamonds"></figure>
+            <figure class="card" data-name="The Seal signet" data-line="A heavy oval signet, left smooth for your initials."><img src="assets/card-signet.webp" alt="A polished gold signet ring"></figure>
+            <figure class="card" data-name="The Pour cuff" data-line="A single band of gold, cast whole."><img src="assets/card-cuff.webp" alt="A smooth gold cuff and three gold rings on black stone"></figure>
+            <figure class="card" data-name="The Link bracelet" data-line="Small oval links, each one closed by hand."><img src="assets/card-bracelet.webp" alt="A fine gold link bracelet"></figure>
+            <figure class="card" data-name="The Ingot hoops" data-line="Thick, polished hoops, light to wear."><img src="assets/card-hoops.webp" alt="A pair of thick gold hoop earrings"></figure>
+            <figure class="card" data-name="The Thread necklace" data-line="A fine chain carrying one small diamond."><img src="assets/card-necklace.webp" alt="A fine gold chain with a small diamond worn at the collarbone"></figure>
+          </div>
+        </div>
+        <div class="car-info" aria-live="polite">
+          <h3 class="car-name">The Solitaire</h3>
+          <p class="car-line">Round diamond, four claws, 18-karat gold.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Worn: the photo opens out of an arch -->
+    <section class="worn scene" data-pin aria-labelledby="worn-title">
+      <div class="pin">
+        <div class="worn-window">
+          <img src="assets/worn.webp" alt="The Thread necklace worn with a black dress" loading="lazy">
+        </div>
+        <h2 id="worn-title" class="worn-line">Made to be worn every day, not kept in a box.</h2>
+      </div>
+    </section>
+
+    <!-- 8. The promise: words fill in, small pictures pop between them -->
+    <section class="promise scene" data-pin aria-label="How every piece is made">
+      <div class="pin">
+        <p class="promise-text">Every piece is <span class="pic"><img src="assets/ring/r10.webp" alt=""></span> poured, <span class="pic"><img src="assets/card-earrings.webp" alt=""></span> set and <span class="pic pic-wide"><img src="assets/workshop.webp" alt=""></span> polished by one pair of hands, then <span class="pic"><img src="assets/card-signet.webp" alt=""></span> signed inside before it leaves the&nbsp;atelier.</p>
+      </div>
+    </section>
+
+    <!-- 9. Visit and booking -->
+    <section class="visit" id="visit" aria-labelledby="visit-title">
+      <div class="visit-photo arch">
+        <img src="assets/boutique.webp" alt="The Coulée boutique: ivory stone walls and lit glass cases" loading="lazy">
+      </div>
+      <div class="visit-body">
+        <h2 id="visit-title">See it in person.</h2>
+        <p class="visit-lead">Book a private viewing at the boutique, or let us show you each piece on a video call.</p>
+
+        <form class="book" novalidate>
+          <fieldset>
+            <legend>How would you like to see it?</legend>
+            <div class="choice" data-group="where">
+              <button type="button" class="chip" aria-pressed="true" data-value="boutique">At the boutique</button>
+              <button type="button" class="chip" aria-pressed="false" data-value="video">On a video call</button>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Which piece?</legend>
+            <div class="choice" data-group="piece">
+              <button type="button" class="chip" aria-pressed="true" data-value="The Solitaire">The Solitaire</button>
+              <button type="button" class="chip" aria-pressed="false" data-value="The Drop earrings">The Drop earrings</button>
+              <button type="button" class="chip" aria-pressed="false" data-value="The Seal signet">The Seal signet</button>
+              <button type="button" class="chip" aria-pressed="false" data-value="The Pour cuff">The Pour cuff</button>
+              <button type="button" class="chip" aria-pressed="false" data-value="The Link bracelet">The Link bracelet</button>
+              <button type="button" class="chip" aria-pressed="false" data-value="The Ingot hoops">The Ingot hoops</button>
+              <button type="button" class="chip" aria-pressed="false" data-value="The Thread necklace">The Thread necklace</button>
+              <button type="button" class="chip" aria-pressed="false" data-value="the whole collection">Not sure yet</button>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Day</legend>
+            <div class="choice days" data-group="day"></div>
+          </fieldset>
+          <fieldset>
+            <legend>Time</legend>
+            <div class="choice times" data-group="time"></div>
+          </fieldset>
+          <div class="fields">
+            <label>Your name
+              <input name="name" autocomplete="name" required>
+            </label>
+            <label>Phone or email
+              <input name="contact" autocomplete="email" required>
+            </label>
+          </div>
+          <p class="form-error" role="alert" hidden></p>
+          <button class="btn submit" type="submit">Book the viewing</button>
+        </form>
+        <div class="booked" role="status" hidden>
+          <h3>Your viewing is booked.</h3>
+          <p class="booked-line"></p>
+          <button type="button" class="link again">Book another</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p class="foot-mark" aria-hidden="true">Coulée</p>
+    <div class="foot-cols">
+      <p>The boutique<br>9 Foundry Lane<br>Open Tuesday to Saturday, 10 to 7</p>
+      <p>The atelier<br>Visits by appointment<br>Ring sizing and repairs for life</p>
+      <p>A concept website by <a href="https://suhailchalil.github.io/">Tomato Studio</a>.<br>Coulée is not a real shop.</p>
+    </div>
+  </footer>
+
+  <script src="app.js?v=2"></script>
+</body>
+</html>
